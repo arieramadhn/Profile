@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arie Ramadhan</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- FontAwesome untuk Icon -->
+    <link rel="stylesheet" href="https://cloudflare.com" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigasi -->
+    <nav>
+      <div class="logo">MyProfile<span>.</span></div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skils</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+    </nav>
+
+    <!-- Header / Hero Section -->
+    <header id="home">
+      <div class="header-content">
+        <!-- Ganti URL src di bawah ini dengan foto Anda sendiri -->
+        <img
+          src="https://via.placeholder.com/200"
+          alt="Foto Profil"
+          class="profile-img"
+        />
+        <h1>Hello, I'am <span class="highlight">Arie Ramadhan</span></h1>
+        <p class="typing-text">
+          I'am a <span id="typed-role"></span><span class="cursor">|</span>
+        </p>
+        <div class="social-links">
+          <a href="https://github.com/arieramadhn"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="https://www.instagram.com/arieramadhn/"
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+        <a href="https://linktr.ee/arieramadhn" class="btn">Contact me</a>
+      </div>
+    </header>
+
+    <!-- Tentang Saya -->
+    <section id="about">
+      <h2>About me</h2>
+      <div class="about-content">
+        <p>
+          I am a passionate professional in the fields of technology and web
+          development. I enjoy solving complex problems and building
+          applications that are visually appealing and user-friendly. I am
+          always open to learning new things and collaborating within a team.
+        </p>
+      </div>
+    </section>
+
+    <!-- Keahlian -->
+    <section id="skills">
+      <h2>My Skils</h2>
+      <div class="skills-container">
+        <div class="skill-card"><i class="fab fa-html5"></i> HTML5</div>
+        <div class="skill-card"><i class="fab fa-css3-alt"></i> CSS3</div>
+        <div class="skill-card"><i class="fab fa-js"></i> JavaScript</div>
+        <div class="skill-card"><i class="fab fa-react"></i> React JS</div>
+        <div class="skill-card"><i class="fab fa-php"></i> PHP</div>
+        <div class="skill-card"><i class="fab fa-python"></i> Python</div>
+        <div class="skill-card"><i class="fas fa-paint-brush"></i> UI/UX</div>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="contact">
+      <h2>Send Message</h2>
+      <form id="contact-form">
+        <input type="text" placeholder="Nama Lengkap" required />
+        <input type="email" placeholder="Email Aktif" required />
+        <textarea placeholder="Tulis pesan Anda di sini..." required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2026 Arie Ramadhan. Create by <i class="">AR</i></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
